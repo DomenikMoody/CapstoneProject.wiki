@@ -93,11 +93,11 @@ ________________________________________________________________________________
 Likes
 
 Like Videos
-1. On video page if you have click the thumbs up icon on your page
-		a. There should be a like from the user on the video if they have already like the video it should already be lit
+            1. On video page if you have click the thumbs up icon on your page
+		      a. There should be a like from the user on the video if they have already like the video it should already be lit
 Unlike Videos
-1. On video page if you have click the thumbs up icon on your page while liked 
-		a. There should be a removal of a like from the user on the video if they have already like the video it should remove the like
+            1. On video page if you have click the thumbs up icon on your page while liked 
+		      a. There should be a removal of a like from the user on the video if they have already like the video it should remove the like
 
 
 ***
