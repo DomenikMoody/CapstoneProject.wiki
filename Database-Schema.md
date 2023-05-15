@@ -42,6 +42,19 @@
 
 * `user_id` references `users` table
 
+## `comments`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| comments       | string    | not null           |
+| user_id| integer    | not null, foreign key      |
+| video_id | integer   | not null, foreign Key |
+| created_at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+* `uploader_id` references `users` table
+
 ## `playlist_videos`
 
 | column name   | data type | details                        |
