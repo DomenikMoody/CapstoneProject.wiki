@@ -16,7 +16,7 @@ Sign Up
 Log In
 	1. When on /login page
 		a. I would like a modal to pop up have a login button which in turn redirects me to a login page
-	2. When inputing invalid data on  the login form
+	2. When imputing invalid data on  the login form
 		a. I would like to just reload the page with an invalid password or email error
 
 Demo User
@@ -27,7 +27,7 @@ Log Out
 		a. While on any page I want to be able to see the log out button whenever and wherever
 
 
-______________________________________________________________________________________
+___________________________________________________________________________________________________________________________
 
 
 Video
@@ -71,4 +71,33 @@ Updating Playlist
 Delete Playlist
 	1. On profile page if you have playlists on your page
 		a. There should be a dropdown where it should give you the option to delete the playlist
+
+_____________________________________________________________________________________________________________________
+Comments
+
+Create Comment
+	1.when you view a videos page you will have a section available to leave a comment 
+		a. On successful creation of playlist it should bring me to the playlist
+		b. On invalid data it the website would give me validation errors and allow us to make any correction needed
+Reading comments
+	1. on the enter the video page all the comments should be at the bottom
+
+Updating comments
+	1. On video page if you have comments on your page
+		a. you should be able to click the menu button and be able to update comment
+
+Delete Comments
+	1. On video page if you have comments on your page
+		a. There should be a dropdown where it should give you the option to delete the comments
+_____________________________________________________________________________________________________________________
+Likes
+
+Like Videos
+1. On video page if you have click the thumbs up icon on your page
+		a. There should be a like from the user on the video if they have already like the video it should already be lit
+Unlike Videos
+1. On video page if you have click the thumbs up icon on your page while liked 
+		a. There should be a removal of a like from the user on the video if they have already like the video it should remove the like
+
+
 ***
