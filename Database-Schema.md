@@ -53,7 +53,8 @@
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-* `uploader_id` references `users` table
+* `user_id` references `users` table
+* `video_id` references `video` table
 
 ## `playlist_videos`
 
