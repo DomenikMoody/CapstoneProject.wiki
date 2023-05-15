@@ -30,24 +30,24 @@ Log Out
 ______________________________________________________________________________________
 
 
-Song
+Video
 
-Create Songs
-	1. On the navbar I would like there to be a button that allows brings me to /create_song page
-		a. On successful creation of Song it should bring me to the song
-		b. On invalid data it the website would give me validation errors and allow us to make any    		    correction needed
+Create video
+	1. In the Profile Page called my channel that only the user can see i would like there to be a button for upload a video
+		a. On successful creation of video it should bring me to the video
+		b. On invalid data it the website would give me validation errors and allow us to make any correction needed
 
-Reading Songs
-	1. On click of any song, the song should play.
+Reading video
+	1. On click of any video, the song should play.
 		a. On completion of the song it should play next song on Playlist if there is any
 
-Updating Songs
-	1. On profile page if you have songs on your page
+Updating video
+	1. On profile page if you have Video on your page
 		a.
-		b. You should be able change the song image / description
+		b. You should be able change the video image / description
 
-Delete Songs
-	1. On profile page if you have songs on your page
+Delete video
+	1. On profile page if you have video on your page
 		a. There should be a dropdown where it should give you the option to delete the song
 
 
@@ -57,18 +57,18 @@ Playlist
 Create Playlist
 	1. On the navbar I would like there to be a button that allows brings me to /playlist page
 		a. On successful creation of playlist it should bring me to the playlist
-		b. On invalid data it the website would give me validation errors and allow us to make any    		    correction needed
+		b. On invalid data it the website would give me validation errors and allow us to make any correction needed
 
 Reading Playlist
 	1. On click of any playlist, the song should play.
-		a. On completion of the song it should play next song on Playlist if there is any
+		a. On completion of the video it should play next video on Playlist if there is any
 
 Updating Playlist
-	1. On profile page if you have songs on your page
+	1. On profile page if you have video on your page
 		a.
 		b. You should be able change the playlist image / description
 
-Delete Songs
+Delete Playlist
 	1. On profile page if you have playlists on your page
 		a. There should be a dropdown where it should give you the option to delete the playlist
 ***
