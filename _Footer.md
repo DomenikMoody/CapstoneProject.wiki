@@ -7,24 +7,24 @@ The CRUD’s available to the user would be songs and playlists, as for the part
 
 Sign Up
 1. When on /signup page
-* Be able to enter my email, username, and password
-* Upon successful signup automatically logs me in and sends me to my all videos
+     * Be able to enter my email, username, and password
+     * Upon successful signup automatically logs me in and sends me to my all videos
 2. When failing the signup form
-* The website would inform me on anything incorrect that I would need to change
-* Keep information on page when retrying to sign up again
+     * The website would inform me on anything incorrect that I would need to change
+     * Keep information on page when retrying to sign up again
 
 Log In
 1. When on /login page
-* I would like a modal to pop up have a login button which in turn redirects me to a login page
-*  When imputing invalid data on  the login form
-* I would like to just reload the page with an invalid password or email error
+      * I would like a modal to pop up have a login button which in turn redirects me to a login page
+      *  When imputing invalid data on  the login form
+      * I would like to just reload the page with an invalid password or email error
 
 Demo User
 1. Ask an unregistered user, I would like a button that skips the signup and allows people to access 	    the site.
 
 Log Out
 1. When logged in I want to be able to find a log out button easily on the nav bar
-* While on any page I want to be able to see the log out button whenever and wherever
+     * While on any page I want to be able to see the log out button whenever and wherever
 
 
 ___________________________________________________________________________________________________________________________
