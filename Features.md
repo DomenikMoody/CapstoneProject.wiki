@@ -21,15 +21,19 @@
 * Logged in users can create playlists of videos.
 * Logged in users can edit and delete their own playlist.
 * All users can view playlist on playlistpage.
-
-## 4. Likes
+## 4. Comments
+* Logged in user can post a comment on videos
+* Logged in user can remove they comment from videos
+* Logged in user can edit they comment on videos
+* All users can view Comments on videoPage
+## 5. Likes
 
 * Logged in users can like video.
 * Logged in users can remove their own like from videos.
 * All users can see how many users have liked a video.
 
 
-## 5. Bonus Features
+## 6. Bonus Features
 
 * Amazon WebService.
 * Users can search for videos to view all of our archive.
