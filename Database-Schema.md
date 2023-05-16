@@ -1,6 +1,7 @@
 
 # **Database Schema**
-![youtube schema](https://github.com/DomenikMoody/CapstoneProject/assets/120535217/40998002-2c0a-48fb-8857-554d41565e6b)
+![new youtube schema](https://github.com/DomenikMoody/CapstoneProject/assets/120535217/d17bbf5d-3bab-4736-aac7-642cad884d4d)
+
 
 ## `users`
 
