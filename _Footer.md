@@ -7,11 +7,11 @@ The CRUD’s available to the user would be songs and playlists, as for the part
 
 Sign Up
 1. When on /signup page
-		a. Be able to enter my email, username, and password
-		b. Upon successful signup automatically logs me in and sends me to my recommended musics
-	2. When failing the signup form
-		a. The website would inform me on anything incorrect that I would need to change
-		b. Keep information on page when retrying to sign up again
+* Be able to enter my email, username, and password
+* Upon successful signup automatically logs me in and sends me to my recommended musics
+2. When failing the signup form
+* The website would inform me on anything incorrect that I would need to change
+* Keep information on page when retrying to sign up again
 
 Log In
 	1. When on /login page
