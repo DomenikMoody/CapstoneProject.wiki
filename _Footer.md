@@ -6,7 +6,7 @@ User Stories
 The CRUD’s available to the user would be songs and playlists, as for the partial CRUD’s that would be likes and a profile page. 
 
 Sign Up
-	1. When on /signup page
+1. When on /signup page
 		a. Be able to enter my email, username, and password
 		b. Upon successful signup automatically logs me in and sends me to my recommended musics
 	2. When failing the signup form
